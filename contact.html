@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Fixora - We're Here to Help</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-hero {
+            padding: 140px 0 60px;
+            text-align: center;
+            background: var(--bg-alt);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .contact-method {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-method h3 {
+            font-size: 1.125rem;
+            margin-bottom: 4px;
+        }
+
+        .contact-method p {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 400px;
+            background: #e2e8f0;
+            border-radius: var(--radius-lg);
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #cbd5e1;
+        }
+
+        @media (max-width: 991px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="home-page">
+    <!-- Menu Backdrop -->
+    <div class="menu-backdrop"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap" style="color: var(--primary);"></i>
+                Fix<span>ora.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="professionals.html" class="nav-link">Professionals</a></li>
+                <li><a href="booking.html" class="nav-link">Book Now</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li class="nav-auth">
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="booking.html" class="btn btn-primary">Get Started</a>
+                </li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="contact-hero">
+        <div class="container animate-fade-up">
+            <span class="section-subtitle">Get in touch</span>
+            <h1 class="section-title" style="margin-bottom: 20px;">We'd Love to <span class="text-gradient">Hear From
+                    You</span></h1>
+            <p style="color: var(--text-light); max-width: 600px; margin: 0 auto;">Have questions about our services or
+                want to join as a professional? Our team is ready to assist you.</p>
+        </div>
+    </section>
+
+    <!-- Contact Grid -->
+    <section>
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Info Column -->
+                <div class="contact-info">
+                    <div class="card contact-method reveal">
+                        <div class="contact-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>support@fixora.com</p>
+                            <p>info@fixora.com</p>
+                        </div>
+                    </div>
+
+                    <div class="card contact-method reveal">
+                        <div class="contact-icon">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+92 304 4762204</p>
+                            <p>Mon - Sun, 9am - 9pm</p>
+                        </div>
+                    </div>
+
+                    <div class="card contact-method reveal">
+                        <div class="contact-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 style="margin-bottom: 15px;">Our Offices</h3>
+                            <div style="display: flex; flex-direction: column; gap: 15px;">
+                                <div>
+                                    <p style="font-weight: 600; color: var(--dark); margin-bottom: 2px; font-size: 0.95rem;">New York City (HQ)</p>
+                                    <p style="font-size: 0.85rem;">One World Trade Center, Suite 4500, NY</p>
+                                </div>
+                                <div>
+                                    <p style="font-weight: 600; color: var(--dark); margin-bottom: 2px; font-size: 0.95rem;">Lahore, Pakistan</p>
+                                    <p style="font-size: 0.85rem;">Plot 123, Block A, Commercial Area</p>
+                                </div>
+                                <div>
+                                    <p style="font-weight: 600; color: var(--dark); margin-bottom: 2px; font-size: 0.95rem;">London, UK</p>
+                                    <p style="font-size: 0.85rem;">100 King's Cross Road, London</p>
+                                </div>
+                                <div>
+                                    <p style="font-weight: 600; color: var(--dark); margin-bottom: 2px; font-size: 0.95rem;">Sydney, Australia</p>
+                                    <p style="font-size: 0.85rem;">Level 12, 100 George Street, NSW</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="card reveal" style="padding: 40px;">
+                    <form onsubmit="simulateFormSubmit(event, 'Message sent! We\'ll get back to you within 24 hours.')">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-control" placeholder="DA" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-control" placeholder="Khan" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="dakhan@example.com" required>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label class="form-label">Country</label>
+                                <select class="form-control" required>
+                                    <option value="" disabled selected>Select country</option>
+                                    <option value="usa">United States</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="pakistan">Pakistan</option>
+                                    <option value="australia">Australia</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">City</label>
+                                <select class="form-control" required>
+                                    <option value="" disabled selected>Select city</option>
+                                    <optgroup label="United States">
+                                        <option value="nyc">New York City</option>
+                                        <option value="la">Los Angeles</option>
+                                        <option value="chicago">Chicago</option>
+                                    </optgroup>
+                                    <optgroup label="United Kingdom">
+                                        <option value="london">London</option>
+                                        <option value="manchester">Manchester</option>
+                                        <option value="birmingham">Birmingham</option>
+                                    </optgroup>
+                                    <optgroup label="Pakistan">
+                                        <option value="lahore">Lahore</option>
+                                        <option value="karachi">Karachi</option>
+                                        <option value="islamabad">Islamabad</option>
+                                    </optgroup>
+                                    <optgroup label="Australia">
+                                        <option value="sydney">Sydney</option>
+                                        <option value="melbourne">Melbourne</option>
+                                        <option value="brisbane">Brisbane</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <select class="form-control" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="booking">Booking Issue</option>
+                                <option value="pro">Join as Professional</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="6" placeholder="How can we help you?"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; justify-content: center; padding: 16px;">
+                            Send Message <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Interactive Map - All Office Locations -->
+            <div class="reveal" style="margin-top: 60px;">
+                <h3 style="text-align: center; margin-bottom: 8px;">Find Us <span class="text-gradient">Worldwide</span></h3>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: 24px;">Click a location to view on the map</p>
+
+                <!-- Location Tabs -->
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px;">
+                    <button onclick="switchMap('lahore')" id="tab-lahore" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.875rem;">🇵🇰 Lahore, Pakistan</button>
+                    <button onclick="switchMap('nyc')" id="tab-nyc" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.875rem;">🇺🇸 New York City</button>
+                    <button onclick="switchMap('london')" id="tab-london" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.875rem;">🇬🇧 London, UK</button>
+                    <button onclick="switchMap('sydney')" id="tab-sydney" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.875rem;">🇦🇺 Sydney, Australia</button>
+                </div>
+
+                <!-- Map iframes -->
+                <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 1px solid var(--border-color);">
+                    <iframe id="map-lahore"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108861.85966373858!2d74.26915152332617!3d31.498877527622935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190483e58107d9%3A0xc23abe6ccc7e2462!2sLahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1715000000001"
+                        width="100%" height="450" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <iframe id="map-nyc"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96708.34194156103!2d-74.11808403697236!3d40.70582452510735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1715000000002"
+                        width="100%" height="450" style="border:0; display:none;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <iframe id="map-london"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d158858.4743508073!2d-0.24168116138180637!3d51.52894715438733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8a00baf21de75%3A0x52963a5addd52a99!2sLondon%2C%20UK!5e0!3m2!1sen!2s!4v1715000000003"
+                        width="100%" height="450" style="border:0; display:none;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <iframe id="map-sydney"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d212917.59337741988!2d150.74305820000002!3d-33.86785100000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129838f39a743f%3A0x3017d681632a850!2sSydney%20NSW%2C%20Australia!5e0!3m2!1sen!2s!4v1715000000004"
+                        width="100%" height="450" style="border:0; display:none;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <script>
+                function switchMap(location) {
+                    const maps = ['lahore', 'nyc', 'london', 'sydney'];
+                    maps.forEach(m => {
+                        document.getElementById('map-' + m).style.display = (m === location) ? 'block' : 'none';
+                        const tab = document.getElementById('tab-' + m);
+                        if (m === location) {
+                            tab.classList.remove('btn-secondary');
+                            tab.classList.add('btn-primary');
+                        } else {
+                            tab.classList.remove('btn-primary');
+                            tab.classList.add('btn-secondary');
+                        }
+                    });
+                }
+            </script>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-newsletter">
+                <div>
+                    <h3>Join the Fixora Community</h3>
+                    <p>Subscribe to our newsletter for exclusive offers, tips, and updates.</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 24px;">
+                        <i data-lucide="zap" style="color: var(--secondary);"></i>
+                        Fix<span>ora.</span>
+                    </a>
+                    <p>Making everyday services simple, fast, and reliable for everyone across Pakistan. The premium service marketplace.</p>
+                    <div style="display: flex; gap: 16px; margin-top: 24px;">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="linkedin"></i></a>
+                    </div>
+                    <p style="color: #94a3b8; font-size: 0.75rem; margin-top: 24px; text-transform: uppercase; letter-spacing: 1px;">Download the App</p>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap;">
+                        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); padding: 8px 14px; border-radius: 10px; color: white; text-decoration: none;">
+                            <i data-lucide="apple" style="width: 22px; height: 22px;"></i>
+                            <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                <span style="font-size: 0.5rem; opacity: 0.75;">Download on the</span>
+                                <span style="font-size: 0.8rem; font-weight: 700;">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); padding: 8px 14px; border-radius: 10px; color: white; text-decoration: none;">
+                            <i data-lucide="play" style="width: 22px; height: 22px;"></i>
+                            <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                <span style="font-size: 0.5rem; opacity: 0.75;">GET IT ON</span>
+                                <span style="font-size: 0.8rem; font-weight: 700;">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="professionals.html">For Professionals</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Trust & Safety</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact</h4>
+                    <p style="color: #94a3b8; font-size: 0.875rem;">Plot 123, Block A, Commercial Area<br>Lahore, Pakistan</p>
+                    <p style="color: #94a3b8; font-size: 0.875rem; margin-top: 12px;"><i data-lucide="mail" style="width: 14px; vertical-align: middle; margin-right: 5px;"></i> support@fixora.com</p>
+                    <p style="color: #94a3b8; font-size: 0.875rem; margin-top: 12px;"><i data-lucide="phone" style="width: 14px; vertical-align: middle; margin-right: 5px;"></i> +92 304 4762204</p>
+                </div>
+            </div>
+            <div class="footer-bottom" style="flex-direction: column; gap: 16px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 16px;">
+                    <p>&copy; 2026 Fixora Services. All rights reserved. Designed for Daniyal Chaudhary.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                        <span style="color: #64748b; font-size: 0.75rem;">We Accept:</span>
+                        <div style="background:#fff; padding: 3px 8px; border-radius: 5px; height: 26px; display:inline-flex; align-items:center;"><span style="font-weight:900; font-style:italic; color:#1a1f71; font-size:0.8rem;">VISA</span></div>
+                        <div style="background:#fff; padding: 0 8px; border-radius: 5px; height: 26px; display:inline-flex; align-items:center;">
+                            <div style="width:16px; height:16px; background:#EB001B; border-radius:50%;"></div>
+                            <div style="width:16px; height:16px; background:#F79E1B; border-radius:50%; margin-left:-6px;"></div>
+                        </div>
+                        <div style="background:#2E77BC; padding: 3px 8px; border-radius: 5px; height: 26px; display:inline-flex; align-items:center;"><span style="font-weight:700; color:#fff; font-size:0.65rem;">AMEX</span></div>
+                        <div style="background:linear-gradient(135deg,#c8102e,#e83e5a); padding: 3px 8px; border-radius: 5px; height: 26px; display:inline-flex; align-items:center;"><span style="font-weight:700; color:#fff; font-size:0.65rem;">JazzCash</span></div>
+                        <div style="background:linear-gradient(135deg,#00a651,#00c261); padding: 3px 8px; border-radius: 5px; height: 26px; display:inline-flex; align-items:center;"><span style="font-weight:700; color:#fff; font-size:0.65rem;">EasyPaisa</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating AI Button -->
+    <div class="ai-fab" id="ai-fab">
+        <div class="ai-fab-glow"></div>
+        <button class="ai-fab-btn">
+            <i data-lucide="message-circle"></i>
+        </button>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-window" id="chatbot-window">
+        <div class="chatbot-header">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="position: relative;">
+                    <div style="width: 42px; height: 42px; background: linear-gradient(135deg, #6366f1, #a855f7); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i data-lucide="sparkles" style="color: white; width: 20px; height: 20px;"></i>
+                    </div>
+                    <div style="position: absolute; bottom: 1px; right: 1px; width: 10px; height: 10px; background: #10b981; border-radius: 50%; border: 2px solid white;"></div>
+                </div>
+                <div>
+                    <div style="font-weight: 700; font-size: 0.95rem;">Fixora AI</div>
+                    <div style="font-size: 0.7rem; opacity: 0.8; display: flex; align-items: center; gap: 4px;">
+                        <span style="width: 6px; height: 6px; background: #10b981; border-radius: 50%; display: inline-block;"></span>
+                        Online · Typically replies instantly
+                    </div>
+                </div>
+            </div>
+            <button id="close-chatbot" style="background: rgba(255,255,255,0.15); border: none; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; color: white;">
+                <i data-lucide="x" style="width: 16px; height: 16px;"></i>
+            </button>
+        </div>
+        <div class="chatbot-body" id="chatbot-body">
+            <div class="chat-message bot">
+                <div class="chat-avatar"><i data-lucide="sparkles"></i></div>
+                <div>
+                    <div class="chat-bubble">👋 Hi! I'm <strong>Fixora AI</strong>, your smart service assistant.<br><br>I can help you find the right professional, check pricing, or answer any questions!</div>
+                    <div style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px; margin-left: 4px;">Just now</div>
+                </div>
+            </div>
+            <div id="quick-replies" style="padding: 8px 16px 12px; display: flex; gap: 8px; flex-wrap: wrap;">
+                <button class="quick-chip" onclick="sendQuickReply('How do I book a service?')">📅 How to Book</button>
+                <button class="quick-chip" onclick="sendQuickReply('What services do you offer?')">🔧 Services</button>
+                <button class="quick-chip" onclick="sendQuickReply('How much does it cost?')">💰 Pricing</button>
+                <button class="quick-chip" onclick="sendQuickReply('Are professionals verified?')">✅ Verification</button>
+                <button class="quick-chip" onclick="sendQuickReply('How do I contact support?')">📞 Support</button>
+                <button class="quick-chip" onclick="sendQuickReply('Where are your offices?')">🌍 Offices</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <div style="display: flex; gap: 8px; align-items: center; width: 100%;">
+                <input type="text" placeholder="Ask me anything about Fixora..." id="chatbot-input" style="flex: 1;">
+                <button class="chatbot-send" id="chatbot-send-btn"><i data-lucide="send"></i></button>
+            </div>
+            <div style="text-align: center; font-size: 0.65rem; color: #94a3b8; margin-top: 8px;">Powered by <strong style="color: var(--primary);">Fixora AI</strong></div>
+        </div>
+    </div>
+
+    <!-- Command Menu Modal -->
+    <div class="cmd-menu-overlay" id="cmd-menu">
+        <div class="cmd-menu-container glass-card tilt-card">
+            <div class="cmd-menu-header">
+                <i data-lucide="search" style="color: var(--text-light);"></i>
+                <input type="text" placeholder="What do you need help with?" id="cmd-input" autocomplete="off">
+                <div class="cmd-badge">ESC</div>
+            </div>
+            <div class="cmd-menu-body">
+                <div class="cmd-section-title">Suggestions</div>
+                <div class="cmd-item">
+                    <i data-lucide="zap" style="color: #f59e0b;"></i>
+                    <span>Book Electrician</span>
+                    <div class="cmd-shortcut">↳</div>
+                </div>
+                <div class="cmd-item">
+                    <i data-lucide="droplet" style="color: #3b82f6;"></i>
+                    <span>Plumbing Repair</span>
+                    <div class="cmd-shortcut">↳</div>
+                </div>
+                <div class="cmd-item">
+                    <i data-lucide="home" style="color: #10b981;"></i>
+                    <span>Deep Home Cleaning</span>
+                    <div class="cmd-shortcut">↳</div>
+                </div>
+                <div class="cmd-section-title" style="margin-top: 15px;">AI Actions</div>
+                <div class="cmd-item ai-action">
+                    <i data-lucide="sparkles" style="color: #a855f7;"></i>
+                    <span class="text-gradient">Ask Fixora AI to find the best pro</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>lucide.createIcons();</script>
+    <script src="main.js"></script>
+</body>
+
+</html>
